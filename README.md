@@ -21,3 +21,9 @@ printf 'RC_IOS_API_KEY=\nRC_ANDROID_API_KEY=\n' > .env   # RevenueCat keys (payw
 flutter pub get
 flutter run
 ```
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free to read, run, modify and share for non-commercial use.
+Commercial use, including publishing it or a derivative to an app store, needs permission:
+[hello@stanimeros.com](mailto:hello@stanimeros.com).
