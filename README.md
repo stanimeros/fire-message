@@ -2,6 +2,8 @@
 
 Send and test Firebase Cloud Messaging (FCM) push notifications from your phone. No terminal, no scripts, no laptop.
 
+**[Get it on the App Store and Google Play →](https://stanimeros.com/projects/fire-message)**
+
 <img src="fastlane/appstoresuite/contact_sheet_en.png" alt="Fire Message screenshots" width="720">
 
 ## What it does
